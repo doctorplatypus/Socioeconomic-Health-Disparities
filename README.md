@@ -1,3 +1,4 @@
+**[Read the one-page summary of this project](PUBLIC-REPORT.md)**
 # Socioeconomic-Health-Disparities
 
 UIC, CS 418: Introduction to Data Science, Fall 2026
@@ -9,7 +10,8 @@ UIC, CS 418: Introduction to Data Science, Fall 2026
 - Andrew Mcclendon
 - Auon Muhammad Naqvi
 - Jesus Rodriguez
-
+- 
+=
 ## Research Questions
 
 - How is median household income associated with differences in air pollution exposure across Chicago community areas?
