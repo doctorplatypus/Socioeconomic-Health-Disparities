@@ -12,4 +12,4 @@ Thirdly, we expected neighborhoods where residents drive more to have more traff
 
 Finally, we discovered that the number of jobs in a neighborhood had a high association with more CO2 emissions. As the number of jobs in a neighborhood went up, so too did their CO2 emissions. This could be because of a greater number of cars on the road as opposed to the proportion of people who drove in any given neighborhood.
 
-![Figure title that states the point](PublicReportFigures)
+![Figure title that states the point](PublicReportFigures/simplifiedlogreg.png)
