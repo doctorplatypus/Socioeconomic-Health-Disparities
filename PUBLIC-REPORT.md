@@ -6,7 +6,7 @@ First, we discovered that location alone does not explain pollution patterns acr
 
 Next, we explored the possibility of using income as a means to predict the pollution levels across Chicago's 77 neighborhoods. To test this connection between economic standing and pollution levels, we compared 2 models. The results showed that income alone offered little help in accurately predicting air pollution.
 
-![Figure title that states the point](PublicReportFigures)
+![Figure title that states the point](PublicReportFigures/PM25-Prediction-Error-Report.png)
 
 Thirdly, we expected neighborhoods where residents drive more to have more traffic pollution, but found the opposite. Areas where households drive the least, like the Loop, had the most traffic emissions per square mile. Once we accounted for population density, the link disappeared. We theorize that downtown residents walk or transit while people drive in for work, so the majority of pollution likely comes from non-residents. 
 
