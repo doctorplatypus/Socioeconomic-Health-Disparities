@@ -94,8 +94,6 @@ I compared how much residents drive with traffic CO2 per square mile, dividing b
 
 ### Auon: Finding 4
 
-# Analysis
-
 Based on the below correlation coefficienct matrix, taken from the eda notebook, we can see that there's a pearson r coefficient of 0.800 between number of jobs and Onroad CO2 emissions. I decided to explore this connection further by trying to create a Linear Regression Model to see if we can justify Income having any explanatory power on Onroad CO2. 
 
 | Variable | POP | JOBS | INCOME | ONROAD_CO2 | NONRES_ELE |
